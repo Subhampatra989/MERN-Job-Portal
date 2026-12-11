@@ -40,30 +40,30 @@ const Navbar = () => {
     };
 
     return (
-        <div className="bg-white">
-            <div className="flex items-center justify-between mx-auto max-w-7xl h-16">
+        <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/90 px-4 backdrop-blur-xl">
+            <div className="mx-auto flex h-[72px] max-w-7xl items-center justify-between">
                 <div>
-                    <h1 className="text-2xl font-bold">
-                        Job<span className="text-[#F83002]">Velora</span>
-                    </h1>
-                </div>
+    <Link to="/" className="cursor-pointer text-[1.65rem] font-extrabold tracking-tight text-slate-900">
+        Job<span className="text-indigo-600">Velora</span><span className="ml-1 inline-block h-2 w-2 rounded-full bg-cyan-400" />
+    </Link>
+</div>
 
-                <div className="flex items-center gap-12">
-                    <ul className="flex font-medium items-center gap-5">
+                <div className="flex items-center gap-4 md:gap-10">
+                    <ul className="flex items-center gap-3 text-sm font-semibold text-slate-600 md:gap-7">
                         {user && user.role === 'recruiter' ? (
                             <>
                                 <li>
-                                    <Link to="/admin/companies">Companies</Link>
+                                    <Link className="rounded-lg px-3 py-2 hover:bg-indigo-50 hover:text-indigo-700" to="/admin/companies">Companies</Link>
                                 </li>
                                 <li>
-                                    <Link to="/admin/jobs">Jobs</Link>
+                                    <Link className="rounded-lg px-3 py-2 hover:bg-indigo-50 hover:text-indigo-700" to="/admin/jobs">Jobs</Link>
                                 </li>
                             </>
                         ) : (
                             <>
-                                <li><Link to="/">Home</Link></li>
-                                <li><Link to="/jobs">Jobs</Link></li>
-                                <li><Link to="/browse">Browse</Link></li>
+                                <li><Link className="rounded-lg px-3 py-2 hover:bg-indigo-50 hover:text-indigo-700" to="/">Home</Link></li>
+                                <li><Link className="rounded-lg px-3 py-2 hover:bg-indigo-50 hover:text-indigo-700" to="/jobs">Jobs</Link></li>
+                                <li><Link className="rounded-lg px-3 py-2 hover:bg-indigo-50 hover:text-indigo-700" to="/browse">Browse</Link></li>
                             </>
                         )}
                     </ul>
@@ -71,11 +71,11 @@ const Navbar = () => {
                     {!user ? (
                         <div className="flex items-center gap-2">
                             <Link to="/login">
-                                <Button variant="outline">Login</Button>
+                                <Button variant="outline" className="rounded-xl border-slate-200 px-5 font-semibold text-slate-700 hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700">Login</Button>
                             </Link>
 
                             <Link to="/signup">
-                                <Button className="bg-[#6A38C2] hover:bg-[#5b30a6]">
+                                <Button className="rounded-xl bg-indigo-600 px-5 font-semibold text-white shadow-sm hover:bg-indigo-700">
                                     Signup
                                 </Button>
                             </Link>
@@ -91,7 +91,7 @@ const Navbar = () => {
                                 </Avatar>
                             </PopoverTrigger>
 
-                            <PopoverContent className="w-80">
+                            <PopoverContent className="w-80 rounded-2xl border-slate-200 p-4 shadow-xl">
                                 <div>
                                     <div className="flex gap-2 space-y-2">
                                         <Avatar className="cursor-pointer">
@@ -140,7 +140,7 @@ const Navbar = () => {
                     )}
                 </div>
             </div>
-        </div>
+        </header>
     );
 };
 
