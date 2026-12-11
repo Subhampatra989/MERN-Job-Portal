@@ -4,7 +4,7 @@ A full-stack job portal connecting job seekers with recruiters.
 
  📸 Screenshots
 
-...<img width="1920" height="1080" alt="Screenshot 2026-08-12 232413" src="https://github.com/user-attachments/assets/aa5e1c12-710c-4f83-b467-3c971c304695" />
+...
 
 
 ## ✨ Features
